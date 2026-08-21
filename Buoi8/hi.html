@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      :root {
+        --mau_teky: rgb(57, 169, 57);
+        --mau_2: rgba(57, 169, 57, 0.3);
+      }
+      li {
+        list-style-type: none;
+        width: 110px;
+        padding: 10px 5px;
+        text-align: center;
+      }
+      li:first-child {
+        color: green;
+        background-color: yellow;
+      }
+      li:first-child:hover {
+        background-color: green;
+        color: yellow;
+        cursor: pointer;
+      }
+      li:last-child {
+        background-color: black;
+        color: red;
+      }
+      li:last-child:active {
+        color: black;
+        background-color: red;
+      }
+      #box::before {
+        content: "Teky";
+        color: black;
+      }
+      #box::after {
+        content: "level 6.";
+        color: red;
+        text-transform: uppercase;
+      }
+      #box::first-letter {
+        font-size: 30px;
+      }
+      #box::first-line {
+        text-decoration: underline;
+      }
+      #box::selection {
+        color: yellow;
+        background-color: green;
+      }
+      footer {
+        background-color: green;
+        color: yellow;
+        text-align: center;
+        height: 30px;
+        padding: 7px;
+      }
+    </style>
+  </head>
+  <body>
+    <ul>
+      <li>Phần tử 1</li>
+      <li>Phần tử 2</li>
+      <li>Phần tử 3</li>
+    </ul>
+    <div id="box">
+      Xin chào <br />
+      Siêu nhân lập trình web
+    </div>
+    <footer>
+      <p class="copyright">
+        <span class="content"> copyright @ 2018 </span>
+      </p>
+    </footer>
+  </body>
+</html>

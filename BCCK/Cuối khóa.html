@@ -1,0 +1,1007 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cuối khóa</a></title>
+    <style>
+        a{
+            text-decoration: none;
+            color: white;
+        }
+        body{
+            background-color: white;
+            padding: 0px;
+            margin: 0px;
+        }
+        .logo-img{
+            width: 60px;
+            height: auto;
+            float: left;
+            padding-left: 160px;
+        }
+        .nav{
+            background-color: black;
+            display: block;
+            padding: 5px 10px;
+            box-sizing: border-box;
+            position: relative;
+            z-index: 0;
+            height: 80px;
+        }
+        .nav-item.active{
+            float: left;
+            font-size: 20px;
+            font-weight: bold;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            position: absolute;
+            color: #f2f2eb;
+            margin: 15px 30px;
+            text-align: center;
+            padding-left: 400px;
+            cursor: pointer;
+        }
+        .nav-item{
+            float: left;
+            font-size: 20px;
+            font-weight: bold;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            position: absolute;
+            color: #f2f2eb;
+            margin: 15px 30px;
+            box-sizing: border-box;
+            display: block;
+            padding-left: 500px;
+            cursor: pointer;
+        }
+        .nav-item1{
+            float: left;
+            font-size: 20px;
+            font-weight: bold;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            position: absolute;
+            color: #f2f2eb;
+            margin: 15px 30px;
+            box-sizing: border-box;
+            display: block;
+            padding-left: 600px;
+            cursor: pointer;
+        }
+        .nav-item2{
+            float: left;
+            font-size: 20px;
+            font-weight: bold;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            position: absolute;
+            color: #f2f2eb;
+            margin: 15px 30px;
+            box-sizing: border-box;
+            display: block;
+            padding-left: 720px;
+            cursor: pointer;
+        }
+        .nav-item3{
+            float: left;
+            font-size: 20px;
+            font-weight: bold;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            position: absolute;
+            color: #f2f2eb;
+            margin: 15px 30px;
+            box-sizing: border-box;
+            display: block;
+            padding-left: 830px;
+            cursor: pointer;
+        }
+        .nav-item4{
+            float: left;
+            font-size: 20px;
+            font-weight: bold;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            position: absolute;
+            color: #f2f2eb;
+            margin: 15px 30px;
+            box-sizing: border-box;
+            display: block;
+            padding-left: 940px;
+            cursor: pointer;
+        }
+        .nav-item5{
+            float: left;
+            font-size: 20px;
+            font-weight: bold;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            position: absolute;
+            color: #f2f2eb;
+            margin: 15px 30px;
+            box-sizing: border-box;
+            display: block;
+            padding-left: 1090px;
+            cursor: pointer;
+        }
+        .nav-item6{
+            float: left;
+            font-size: 20px;
+            font-weight: bold;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            position: absolute;
+            color: #f2f2eb;
+            margin: 15px 30px;
+            box-sizing: border-box;
+            display: block;
+            padding-left: 1220px;
+            cursor: pointer;
+        }
+        .text-red{
+            color: red;
+        }
+        #ghichu{
+            padding-left: 240px;
+        }
+        #hinhanh1 img{
+            text-align: left;
+            font-family: Arial;
+            height: 100%;
+            position: absolute;
+            width: 30%;
+            height: 34%;
+            margin-left: 240px;
+            vertical-align: middle;
+            border-style: none;
+            cursor: pointer;
+        }
+        #noidung1{
+            display: block;
+            font-family: Arial;
+            font-style: normal;
+            line-height: 130%;
+            position: absolute;
+            color: #333;
+            padding-top: 250px;
+            padding-left: 240px;
+            cursor: pointer;
+        }
+        #noidung2{
+            display: block;
+            font-family: Arial;
+            font-style: normal;
+            position: absolute;
+            color: #444;
+            padding-top: 340px;
+            padding-left: 240px;
+            cursor: pointer;
+        }
+        #hinhanh2 img{
+            text-align: left;
+            font-family: Arial;
+            height: 100%;
+            position: absolute;
+            width: 17%;
+            height: 18%;
+            margin-left: 750px;
+            margin-top: 2px;
+            border-style: none;
+            cursor: pointer;
+        }
+        #noidung3{
+            display: block;
+            font-family: Arial;
+            font-style: normal;
+            line-height: 150%;
+            position: absolute;
+            color: #333;
+            padding-top: 130px;
+            padding-left: 750px;
+            cursor: pointer;
+        }
+        #hinhanh3 img{
+            text-align: left;
+            font-family: Arial;
+            height: 100%;
+            position: absolute;
+            width: 17%;
+            height: 18%;
+            margin-left: 750px;
+            margin-top: 280px;
+            border-style: none;
+            cursor: pointer;
+        }
+        #noidung4{
+            display: block;
+            font-family: Arial;
+            font-style: normal;
+            line-height: 150%;
+            position: absolute;
+            color: #333;
+            padding-top: 410px;
+            padding-left: 750px;
+            cursor: pointer;
+        }
+        #hinhanh4 img{
+            text-align: left;
+            font-family: Arial;
+            height: 100%;
+            position: absolute;
+            width: 17%;
+            height: 18%;
+            margin-left: 1050px;
+            margin-top: 2px;
+            border-style: none;
+            cursor: pointer;
+        }
+        #noidung5{
+            display: block;
+            font-family: Arial;
+            font-style: normal;
+            line-height: 150%;
+            position: absolute;
+            color: #333;
+            padding-top: 130px;
+            padding-left: 1050px;
+            cursor: pointer;
+        }
+        #hinhanh5 img{
+            text-align: left;
+            font-family: Arial;
+            height: 100%;
+            position: absolute;
+            width: 17%;
+            height: 18%;
+            margin-left: 1050px;
+            margin-top: 280px;
+            border-style: none;
+            cursor: pointer;
+        }
+        #noidung6{
+            display: block;
+            font-family: Arial;
+            font-style: normal;
+            line-height: 150%;
+            position: absolute;
+            color: #333;
+            padding-top: 410px;
+            padding-left: 1050px;
+            cursor: pointer;
+        }
+        #ghichu1{
+            position: absolute;
+            padding-top: 590px;
+            padding-left: 240px;
+        }
+        #duongke{
+            color: blue;
+            width: 90%;
+            position: absolute;
+            padding-left: 80px;    
+            padding-top: 630px;
+        }
+        #hinh1 img{
+            text-align: left;
+            font-family: Arial;
+            height: 100%;
+            position: absolute;
+            width: 19%;
+            height: 20%;
+            margin-left: 240px;
+            margin-top: 700px;
+            border-style: none;
+            cursor: pointer;
+        }
+        #dung1{
+            display: block;
+            font-family: Arial;
+            font-style: normal;
+            line-height: 150%;
+            position: absolute;
+            color: #333;
+            margin-top: 680px;
+            padding-left: 570px;
+            cursor: pointer;
+        }
+        #dung2{
+            display: block;
+            font-family: Times New Roman Times;
+            font-style: normal;
+            position: absolute;
+            color: #444;
+            padding-top: 730px;
+            padding-left: 570px;
+            cursor: pointer;
+        }
+        #duongke1{
+            color: blue;
+            width: 70%;
+            position: absolute;
+            padding-left: 240px;    
+            padding-top: 870px;
+        }
+        #hinh2 img{
+            text-align: left;
+            font-family: Arial;
+            height: 100%;
+            position: absolute;
+            width: 19%;
+            height: 20%;
+            margin-left: 240px;
+            margin-top: 900px;
+            border-style: none;
+            cursor: pointer;
+        }
+        #dung3{
+            display: block;
+            font-family: Arial;
+            font-style: normal;
+            line-height: 150%;
+            position: absolute;
+            color: #333;
+            margin-top: 900px;
+            padding-left: 570px;
+            cursor: pointer;
+        }
+        #dung4{
+            display: block;
+            font-family: Times New Roman Times;
+            font-style: normal;
+            position: absolute;
+            color: #444;
+            padding-top: 950px;
+            padding-left: 570px;
+            cursor: pointer;
+        }
+        #duongke2{
+            color: blue;
+            width: 70%;
+            position: absolute;
+            padding-left: 240px;    
+            padding-top: 1070px;
+        }
+        #hinh3 img{
+            text-align: left;
+            font-family: Arial;
+            height: 100%;
+            position: absolute;
+            width: 19%;
+            height: 20%;
+            margin-left: 240px;
+            margin-top: 1110px;
+            border-style: none;
+            cursor: pointer;
+        }
+        #dung5{
+            display: block;
+            font-family: Arial;
+            font-style: normal;
+            line-height: 150%;
+            position: absolute;
+            color: #333;
+            margin-top: 1080px;
+            padding-left: 570px;
+            cursor: pointer;
+        }
+        #dung6{
+            display: block;
+            font-family: Times New Roman Times;
+            font-style: normal;
+            position: absolute;
+            color: #444;
+            padding-top: 1150px;
+            padding-left: 570px;
+            cursor: pointer;
+        }
+        #duongke3{
+            color: blue;
+            width: 70%;
+            position: absolute;
+            padding-left: 240px;    
+            padding-top: 1280px;
+        }
+        #hinh4 img{
+            text-align: left;
+            font-family: Arial;
+            height: 100%;
+            position: absolute;
+            width: 19%;
+            height: 20%;
+            margin-left: 240px;
+            margin-top: 1320px;
+            border-style: none;
+            cursor: pointer;
+        }
+        #dung7{
+            display: block;
+            font-family: Arial;
+            font-style: normal;
+            line-height: 150%;
+            position: absolute;
+            color: #333;
+            margin-top: 1320px;
+            padding-left: 570px;
+            cursor: pointer;
+        }
+        #dung8{
+            display: block;
+            font-family: Times New Roman Times;
+            font-style: normal;
+            position: absolute;
+            color: #444;
+            padding-top: 1370px;
+            padding-left: 570px;
+            cursor: pointer;
+        }
+        #duongke4{
+            color: blue;
+            width: 70%;
+            position: absolute;
+            padding-left: 240px;    
+            padding-top: 1490px;
+        }
+        #hinh5 img{
+            text-align: left;
+            font-family: Arial;
+            height: 100%;
+            position: absolute;
+            width: 19%;
+            height: 20%;
+            margin-left: 240px;
+            margin-top: 1530px;
+            border-style: none;
+            cursor: pointer;
+        }
+        #dung9{
+            display: block;
+            font-family: Arial;
+            font-style: normal;
+            line-height: 150%;
+            position: absolute;
+            color: #333;
+            margin-top: 1500px;
+            padding-left: 570px;
+            cursor: pointer;
+        }
+        #dung10{
+            display: block;
+            font-family: Times New Roman Times;
+            font-style: normal;
+            position: absolute;
+            color: #444;
+            padding-top: 1580px;
+            padding-left: 570px;
+            cursor: pointer;
+        }
+        #duongke5{
+            color: blue;
+            width: 70%;
+            position: absolute;
+            padding-left: 240px;    
+            padding-top: 1700px;
+        }
+        #hinh6 img{
+            text-align: left;
+            font-family: Arial;
+            height: 100%;
+            position: absolute;
+            width: 19%;
+            height: 20%;
+            margin-left: 240px;
+            margin-top: 1740px;
+            border-style: none;
+            cursor: pointer;
+        }
+        #dung11{
+            display: block;
+            font-family: Arial;
+            font-style: normal;
+            line-height: 150%;
+            position: absolute;
+            color: #333;
+            margin-top: 1720px;
+            padding-left: 570px;
+            cursor: pointer;
+        }
+        #dung12{
+            display: block;
+            font-family: Times New Roman Times;
+            font-style: normal;
+            position: absolute;
+            color: #444;
+            padding-top: 1770px;
+            padding-left: 570px;
+            cursor: pointer;
+        }
+        #duongke6{
+            color: blue;
+            width: 70%;
+            position: absolute;
+            padding-left: 240px;    
+            padding-top: 1910px;
+        }
+        #hinh7 img{
+            text-align: left;
+            font-family: Arial;
+            height: 100%;
+            position: absolute;
+            width: 19%;
+            height: 20%;
+            margin-left: 240px;
+            margin-top: 1950px;
+            border-style: none;
+            cursor: pointer;
+        }
+        #dung13{
+            display: block;
+            font-family: Arial;
+            font-style: normal;
+            line-height: 150%;
+            position: absolute;
+            color: #333;
+            margin-top: 1950px;
+            padding-left: 570px;
+            cursor: pointer;
+        }
+        #dung14{
+            display: block;
+            font-family: Times New Roman Times;
+            font-style: normal;
+            position: absolute;
+            color: #444;
+            padding-top: 1999px;
+            padding-left: 570px;
+            cursor: pointer;
+        }
+        #duongke7{
+            color: blue;
+            width: 70%;
+            position: absolute;
+            padding-left: 240px;    
+            padding-top: 2120px;
+        }
+        #hinh8 img{
+            text-align: left;
+            font-family: Arial;
+            height: 100%;
+            position: absolute;
+            width: 19%;
+            height: 20%;
+            margin-left: 240px;
+            margin-top: 2160px;
+            border-style: none;
+            cursor: pointer;
+        }
+        #dung15{
+            display: block;
+            font-family: Arial;
+            font-style: normal;
+            line-height: 150%;
+            position: absolute;
+            color: #333;
+            margin-top: 2160px;
+            padding-left: 570px;
+            cursor: pointer;
+        }
+        #dung16{
+            display: block;
+            font-family: Times New Roman Times;
+            font-style: normal;
+            position: absolute;
+            color: #444;
+            padding-top: 2210px;
+            padding-left: 570px;
+            cursor: pointer;
+        }
+        #duongke8{
+            color: blue;
+            width: 70%;
+            position: absolute;
+            padding-left: 240px;    
+            padding-top: 2330px;
+        }
+        #hinh9 img{
+            text-align: left;
+            font-family: Arial;
+            height: 100%;
+            position: absolute;
+            width: 19%;
+            height: 20%;
+            margin-left: 240px;
+            margin-top: 2370px;
+            border-style: none;
+            cursor: pointer;
+        }
+        #dung17{
+            display: block;
+            font-family: Arial;
+            font-style: normal;
+            line-height: 150%;
+            position: absolute;
+            color: #333;
+            margin-top: 2350px;
+            padding-left: 570px;
+            cursor: pointer;
+        }
+        #dung18{
+            display: block;
+            font-family: Times New Roman Times;
+            font-style: normal;
+            position: absolute;
+            color: #444;
+            padding-top: 2400px;
+            padding-left: 570px;
+            cursor: pointer;
+        }
+        #duongke9{
+            color: blue;
+            width: 70%;
+            position: absolute;
+            padding-left: 240px;    
+            padding-top: 2540px;
+        }
+        #hinh10 img{
+            text-align: left;
+            font-family: Arial;
+            height: 100%;
+            position: absolute;
+            width: 19%;
+            height: 20%;
+            margin-left: 240px;
+            margin-top: 2580px;
+            border-style: none;
+            cursor: pointer;
+        }
+        #dung19{
+            display: block;
+            font-family: Arial;
+            font-style: normal;
+            line-height: 150%;
+            position: absolute;
+            color: #333;
+            margin-top: 2580px;
+            padding-left: 570px;
+            cursor: pointer;
+        }
+        #dung20{
+            display: block;
+            font-family: Times New Roman Times;
+            font-style: normal;
+            position: absolute;
+            color: #444;
+            padding-top: 2630px;
+            padding-left: 570px;
+            cursor: pointer;
+        }
+        #duongke10{
+            color: blue;
+            width: 70%;
+            position: absolute;
+            padding-left: 240px;    
+            padding-top: 2760px;
+        }
+        #hinh11 img{
+            text-align: left;
+            font-family: Arial;
+            height: 100%;
+            position: absolute;
+            width: 19%;
+            height: 20%;
+            margin-left: 240px;
+            margin-top: 2800px;
+            border-style: none;
+            cursor: pointer;
+        }
+        #dung21{
+            display: block;
+            font-family: Arial;
+            font-style: normal;
+            line-height: 150%;
+            position: absolute;
+            color: #333;
+            margin-top: 2780px;
+            padding-left: 570px;
+            cursor: pointer;
+        }
+        #dung22{
+            display: block;
+            font-family: Times New Roman Times;
+            font-style: normal;
+            position: absolute;
+            color: #444;
+            padding-top: 2830px;
+            padding-left: 570px;
+            cursor: pointer;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="nav">
+        <a href="#" class="logo-img" alt="" srcset="">
+            <img src="logo-footer.webp" alt="Logo" height="60px"/>
+        </a>    
+
+        <a href="" class="nav-item active">Home</a>
+        <a href="#" class="nav-item">News</a>
+        <a href="#" class="nav-item1">Esports</a>
+        <a href="#" class="nav-item2">Anime</a>
+        <a href="#" class="nav-item3">Giải trí</a>
+        <a href="#" class="nav-item4">Khám phá</a>
+        <a href="#" class="nav-item5">Guides</a>
+        <a href="#" class="nav-item6">Videos</a>
+    </div>
+
+    <div id="ghichu">
+        <h1><span class="text-red"> Trang chủ </span>> <span class="text-red"> Anime </span>></h1>
+    </div>
+
+    <div id="nhom1">
+        <div id="hinhanh1">
+            <img src="jujutsu-kaisen-ba-gia-toc-chu-thuat-su-lon-nhat-va-ky-thuat-bi-nguyen-cua-ho-114050.webp">
+        </div>
+
+        <div id="noidung1">
+            <h2>Jujutsu Kaisen: Ba gia tộc chú thuật</h2>
+            <h2>sư lớn nhất và kỹ thuật bị nguyền của họ</h2>
+        </div>
+        <div id="noidung2">
+            <h4>Ba gia tộc chú thuật sư lớn nhất trong Jujutsu Kaisen là</h4>
+            <h4>Gojo, Kamo và Zenin. Họ là hậu duệ của Big Three Vengeful</h4>
+            <h4>Spirit và có ảnh hưởng đáng kể đến thế giới pháp thuật.</h4>
+        </div>
+    </div>
+
+    <div id="nhom2">
+        <div id="hinhanh2">
+            <img src="lo-dien-nhung-guong-mat-xuat-sac-nhat-mua-1-cuoc-thi-sang-tac-truyen-tranh-comink-111301.webp">
+        </div>
+        
+        <div id="noidung3"> 
+            <h4>Lộ diện những gương mặt xuất sắc</h4>
+            <h4>nhất mùa 1 cuộc thi sáng tác truyện</h4>
+            <h4>tranh COMINK</h4>
+        </div>
+    </div>
+
+    <div id="nhom3">
+        <div id="hinhanh3">
+            <img src="jujutsu-kaisen-nhung-dieu-kien-can-thiet-de-trieu-hoi-toji-tro-ve-142046.webp">
+        </div>
+    
+        <div id="noidung4"> 
+            <h4>Jujutsu Kaisen: Những điều kiện cần</h4>
+            <h4>thiết để triệu hồi Toji trở về</h4>
+        </div>
+    </div>
+
+    <div id="nhom4">
+        <div id="hinhanh4">
+            <img src="jujutsu-kaisen-suc-manh-thuc-su-ve-ky-thuat-banh-truong-lanh-dia-cua-sukuna-184612.webp">
+        </div>
+    
+        <div id="noidung5"> 
+            <h4>Jujutsu Kaisen: Sức mạnh thực sự</h4>
+            <h4>về kỹ thuật 'Bành Trướng Lãnh Địa'</h4>
+            <h4>của sukuna</h4>
+        </div>
+    </div>
+
+    <div id="nhom5">
+        <div id="hinhanh5">
+            <img src="jujutsu-kaisen-nhung-buc-tranh-tu-than-va-moi-quan-he-cua-chung-voi-kenjaku-122027.webp">
+        </div>
+    
+        <div id="noidung6"> 
+            <h4>Jujutsu Kaisen: Những bức tranh tử</h4>
+            <h4>thần và mối quan hệ của chúng với</h4>
+            <h4>Kenjaku</h4>
+        </div>
+    </div>
+
+    <div id="duongke">
+        <hr>
+    </div>
+
+    <div id="ghichu1">
+        <h2><span class="text-red"> *TIN MỚI NHẤT* </span></h2>
+    </div>
+
+    <div id="bao1">
+        <div id="hinh1">
+            <img src="one-piece-suc-manh-that-su-cua-luffy-van-chua-duoc-khai-pha-165542.webp" >
+        </div>
+    
+        <div id="dung1">
+            <h3>One Piece: Sức mạnh thật sự của Luffy vẫn chưa được khai phá</h3>
+        </div>
+        <div id="dung2">
+            <h4>Monkey D. Luffy, thuyền trưởng của băng Mũ Rơm, là một trong những nhân vật mạnh nhất trong One Piece.</h4>
+            <h4>Với trái ác quỷ Gomu Gomu, Haki và tài chiến đấu thiên bẩm, Luffy đã đánh bại nhiều đối thủ mạnh mẽ. Tuy</h4>
+            <h4>nhiên, nhiều fan One Piece cho rằng Luffy chưa khai thác hết tiềm năng sức mạnh của mình.</h4>
+        </div>
+    </div>
+
+
+    <div id="duongke1">
+        <hr>
+    </div>
+    <div id="bao2">
+        <div id="hinh2">
+            <img src="naruto-su-khac-biet-giua-cac-loai-rinnegan-noi-bat-nhat-140055.webp" >
+        </div>
+    
+        <div id="dung3">
+            <h3>Naruto: Sự khác biệt giữa các loại Rinnegan nổi bật nhất</h3>
+        </div>
+        <div id="dung4">
+            <h4>Rinnegan được biết đến là nhãn thuật mạnh nhất trong thế giới Naruto và những người sở hữu đôi mắt này</h4>
+            <h4>sẽ có sức mạnh thần thánh.</h4>
+        </div>
+    </div>
+
+
+    <div id="duongke2">
+        <hr>
+    </div>
+    <div id="bao3">
+        <div id="hinh3">
+            <img src="du-dang-duoc-fan-the-gioi-mong-doi-nhung-tac-gia-attack-on-titan-bat-ngo-gui-loi-xin-loi-ve-tap-cuoi-144250.webp" >
+        </div>
+    
+        <div id="dung5">
+            <h3>Dù đang được fan thế giới mong đợi nhưng tác giả Attack on Titan bất ngờ gửi lời xin</h3>
+            <h3>lỗi về tập cuối</h3>
+        </div>
+        <div id="dung6">
+            <h4>Attack on Titan (AOT), một trong những bộ truyện tranh Nhật Bản nổi tiếng nhất thế giới, đã gây ra nhiều tranh</h4>
+            <h4>cãi về cái kết của nó.Tác giả của bộ truyện, Isayama Hajime, đã chính thức lên tiếng xin lỗi khán giả về cái</h4>
+            <h4>kết gây tranh cãi.</h4>
+        </div>
+    </div>
+
+    <div id="duongke3">
+        <hr>
+    </div>
+    <div id="bao4">
+        <div id="hinh4">
+            <img src="qua-khu-cua-jujutsu-kaisen-tiet-lo-dieu-gi-ve-tuong-lai-cua-no-125407.webp" >
+        </div>
+    
+        <div id="dung7">
+            <h3>Quá khứ của Jujutsu Kaisen tiết lộ điều gì về tương lai của nó?</h3>
+        </div>
+        <div id="dung8">
+            <h4>Những đoạn hồi tưởng gần đây của Jujutsu Kaisen đặt ra câu hỏi về lý do tại sao anime này đặc biệt quan tâm</h4>
+            <h4>đến quá khứ. Và điều này có thể tiết lộ điều gì về tương lai của nó?</h4>
+        </div>
+    </div>
+
+
+    <div id="duongke4">
+        <hr>
+    </div>
+    <div id="bao5">
+        <div id="hinh5">
+            <img src="black-clover-cua-yuki-tabata-duoc-dat-len-trang-bia-va-trang-mau-dan-dau-trong-jump-giga-2024-winter-issue-200607.webp" >
+        </div>
+    
+        <div id="dung9">
+            <h3>“Black Clover” của Yuki Tabata Được Đặt Lên Trang Bìa và Trang Màu Dẫn Đầu Trong</h3>
+            <h3>Jump GIGA 2024 Winter Issue</h3>
+        </div>
+        <div id="dung10">
+            <h4>“Black Clover”, một trong những bộ truyện tranh nổi tiếng nhất của Yuki Tabata, đã được chọn làm trang bìa</h4>
+            <h4>và trang màu dẫn đầu cho số Jump GIGA 2024 Winter. Đây là một tin tức thú vị cho tất cả các fan hâm mộ của</h4>
+            <h4>“Black Clover”.</h4>
+        </div>
+    </div>
+
+
+    <div id="duongke5">
+        <hr>
+    </div>
+    <div id="bao6">
+        <div id="hinh6">
+            <img src="review-tokyo-revengers-tenjiku-arc-tap-4takemichi-tro-thanh-thu-linh-hac-long-doi-thu-11-233636.webp" >
+        </div>
+    
+        <div id="dung11">
+            <h3>Tokyo Revengers Tenjiku Arc tập 4:Takemichi trở thành thủ lĩnh Hắc Long đời thứ 11</h3>
+        </div>
+        <div id="dung12">
+            <h4>Tokyo Revengers Tenjiku Arc giới thiệu những thử thách và diễn biến thú vị cho nhân vật chính, Hanagaki</h4>
+            <h4>Takemichi. Tập 4 của phần 3, có tựa đề Come Back to Life, tiếp tục với những nội dung từ tập trước với</h4>
+            <h4>nhiều tình tiết hấp dẫn.</h4>
+        </div>
+    </div>
+
+
+    <div id="duongke6">
+        <hr>
+    </div>
+    <div id="bao7">
+        <div id="hinh7">
+            <img src="anime-tsuki-ga-michibiku-isekai-douchuu-sesson-2-se-ra-mat-vao-mua-dong-2024-130900.webp" >
+        </div>
+    
+        <div id="dung13">
+            <h3>Anime “Tsuki ga Michibiku Isekai Douchuu” sesson 2 sẽ ra mắt vào mùa Đông 2024</h3>
+        </div>
+        <div id="dung14">
+            <h4>Anime “Tsuki ga Michibiku Isekai Douchuu”, còn được biết đến với tên gọi “Tsukimichi -Moonlit Fantasy-”,</h4>
+            <h4>đã tiết lộ thông tin về mùa thứ hai sẽ ra mắt vào mùa đông 2024.</h4>
+        </div>
+    </div>
+
+
+    <div id="duongke7">
+        <hr>
+    </div>
+    <div id="bao8">
+        <div id="hinh8">
+            <img src="anime-high-card-season-2-co-the-ra-mat-trong-nam-2024-224838.webp" >
+        </div>
+    
+        <div id="dung15">
+            <h3>Anime High Card season 2 công bố thời gian ra mắt dự kiến trong năm 2024</h3>
+        </div>
+        <div id="dung16">
+            <h4>Mới đây trên trang web chính thức của mình, nhà sản xuất của anime High Card đã chính thức công bố thời</h4>
+            <h4>gian ra mắt dự kiến season 2 và poster giới thiệu nhân vật.</h4>
+        </div>
+    </div>
+
+
+    <div id="duongke8">
+        <hr>
+    </div>
+    <div id="bao9">
+        <div id="hinh9">
+            <img src="spoiler-blue-lock-chap-238-isagi-ghi-ban-thang-sieu-hang-de-ket-thuc-tran-dau-040150.webp" >
+        </div>
+    
+        <div id="dung17">
+            <h3>Spoiler Blue Lock Chap 238: Isagi ghi bàn thắng siêu hạng để kết thúc trận đấu</h3>
+        </div>
+        <div id="dung18">
+            <h4>Spoiler Blue Lock Chap 238 đã xuất hiện trên mạng và theo dõi quá trình tiến hóa của Isagi và Hiori,</h4> 
+            <h4>vốn đã được củng cố trong phần trước. Chương cuối cùng trình bày phần cuối của trận đấu với Ubers</h4> 
+            <h4>đã diễn ra được gần 30 chương.</h4>
+        </div>
+    </div>
+
+
+    <div id="duongke9">
+        <hr>
+    </div>
+    <div id="bao10">
+        <div id="hinh10">
+            <img src="dark-gathering-cour-2-tung-trailer-va-key-visual-moi-141140.webp" >
+        </div>
+    
+        <div id="dung19">
+            <h3>Dark Gathering cour 2 tung trailer và key visual mới trước khi ra mắt</h3>
+        </div>
+        <div id="dung20">
+            <h4>Anime Dark Gathering cour 2 tung trailer và key visual mới, chính thức ra mắt</h4>
+            <h4>vào ngày 1 tháng 10 năm nay.</h4>  
+        </div>
+    </div>
+
+
+    <div id="duongke10">
+        <hr>
+    </div>
+    <div id="bao11">
+        <div id="hinh11">
+            <img src="jujutsu-kaisen-cu-moi-lan-toji-xuat-hien-trong-manga-la-co-1-nguoi-ngom-174224.webp" >
+        </div>
+    
+        <div id="dung21">
+            <h3>Jujutsu Kaisen: Cứ mỗi lần Toji xuất hiện trong manga là có 1 người "ngỏm"</h3>
+        </div>
+        <div id="dung22">
+            <h4>Mỗi lần Toji xuất hiện trong Manga là có 1 người ngỏm. Toji Fushiguro, còn được biết đến với tên gọi</h4> 
+            <h4>Sát Thủ Pháp Sư, là một nhân vật phản diện chínhtrong loạt truyện tranh hành động siêu nhiên</h4>
+            <h4>Jujutsu Kaisen</h4>  
+        </div>
+    </div>
+    
+</body>
+</html>
